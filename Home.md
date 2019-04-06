@@ -23,6 +23,15 @@ This PR replaces #2 as a rebased branch instead.
 - [ ] Write all the test
 - [ ] Document the code
 
+Perhaps we should try something like this:
+
+```java
+for (int i = 0; i < 5; i++)
+{
+   System.out.println("i is : " + i);
+}
+```
+
 
 
 
